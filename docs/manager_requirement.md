@@ -90,8 +90,3 @@
 | MGR-47 | The system shall protect clinic operational and patient information against unauthorized access.                         |
 
 ---
-
-**Total Functional Requirements: 47**
-
-**Module:** Clinic Manager  
-**System:** Clinic Appointment Management System
